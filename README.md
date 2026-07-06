@@ -1,7 +1,7 @@
 # ATM Management System
 
 ## Overview
-ATM Management System is a console-based Java application developed using Java, JDBC, MySQL, and Object-Oriented Programming (OOP) concepts.
+A console-based ATM Management System developed using Java, JDBC, MySQL, and Object-Oriented Programming (OOP) concepts.
 
 ## Features
 - User Login
@@ -19,11 +19,17 @@ ATM Management System is a console-based Java application developed using Java, 
 ## Project Structure
 
 ATMManagement
-│── src
-│── bin
-│── .classpath
-│── .project
+├── src/
+├── .classpath
+├── .gitignore
+├── .project
+└── .README.md
+
+## Future Enhancements
+- Spring Boot Backend
+- HTML, CSS, JavaScript Frontend
+- Responsive UI
+- REST APIs
 
 ## Author
-
-Purva Mohan Dere
+**Purva Mohan Dere**
