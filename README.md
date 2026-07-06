@@ -4,11 +4,15 @@
 A console-based ATM Management System developed using Java, JDBC, MySQL, and Object-Oriented Programming (OOP) concepts.
 
 ## Features
-- User Login
+
+- Secure PIN Login
 - Balance Inquiry
 - Cash Deposit
 - Cash Withdrawal
-- Exit
+- Mini Statement
+- Change PIN
+- MySQL Database Connectivity using JDBC
+- Console-Based User Interface
 
 ## Technologies Used
 - Java
@@ -16,6 +20,16 @@ A console-based ATM Management System developed using Java, JDBC, MySQL, and Obj
 - MySQL
 - Eclipse IDE
 
+
+## Database
+
+Database Name: `atmdb`
+
+Example Table:
+
+- account
+
+---
 ## Project Structure
 
 ATMManagement
